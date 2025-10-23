@@ -1,0 +1,199 @@
+{
+  "dependencies": {
+    "org.apache.commons.io": [
+      "org.apache.commons.io.channels",
+      "org.apache.commons.io.file",
+      "org.apache.commons.io.function",
+      "org.apache.commons.io.output",
+      "org.apache.commons.io.input",
+      "org.apache.commons.io.filefilter"
+    ],
+    "org.apache.commons.io.build": [
+      "org.apache.commons.io.channels",
+      "org.apache.commons.io.RandomAccessFiles",
+      "org.apache.commons.io.input",
+      "org.apache.commons.io.file",
+      "org.apache.commons.io.IOUtils",
+      "org.apache.commons.io.function",
+      "org.apache.commons.io.IORandomAccessFile",
+      "org.apache.commons.io.output",
+      "org.apache.commons.io.Charsets",
+      "org.apache.commons.io.RandomAccessFileMode"
+    ],
+    "org.apache.commons.io.channels": [
+      "org.apache.commons.io.IOUtils"
+    ],
+    "org.apache.commons.io.comparator": [
+      "org.apache.commons.io.IOCase",
+      "org.apache.commons.io.FilenameUtils",
+      "org.apache.commons.io.FileUtils"
+    ],
+    "org.apache.commons.io.file": [
+      "org.apache.commons.io.RandomAccessFiles",
+      "org.apache.commons.io.build",
+      "org.apache.commons.io.FilenameUtils",
+      "org.apache.commons.io.IOUtils",
+      "org.apache.commons.io.RandomAccessFileMode",
+      "org.apache.commons.io.ThreadUtils",
+      "org.apache.commons.io.function",
+      "org.apache.commons.io.filefilter",
+      "org.apache.commons.io.Charsets",
+      "org.apache.commons.io.FileUtils"
+    ],
+    "org.apache.commons.io.filefilter": [
+      "org.apache.commons.io.file",
+      "org.apache.commons.io.RandomAccessFiles",
+      "org.apache.commons.io.IOCase",
+      "org.apache.commons.io.IOUtils",
+      "org.apache.commons.io.RandomAccessFileMode",
+      "org.apache.commons.io.FilenameUtils",
+      "org.apache.commons.io.function",
+      "org.apache.commons.io.build",
+      "org.apache.commons.io.FileUtils"
+    ],
+    "org.apache.commons.io.function": [
+      "org.apache.commons.io.IOIndexedException",
+      "org.apache.commons.io.IOExceptionList"
+    ],
+    "org.apache.commons.io.input": [
+      "org.apache.commons.io.FileSystem",
+      "org.apache.commons.io.build",
+      "org.apache.commons.io.TaggedIOException",
+      "org.apache.commons.io.file",
+      "org.apache.commons.io.StandardLineSeparator",
+      "org.apache.commons.io.charset",
+      "org.apache.commons.io.IOUtils",
+      "org.apache.commons.io.ThreadUtils",
+      "org.apache.commons.io.function",
+      "org.apache.commons.io.EndianUtils",
+      "org.apache.commons.io.output",
+      "org.apache.commons.io.ByteOrderMark",
+      "org.apache.commons.io.Charsets"
+    ],
+    "org.apache.commons.io.monitor": [
+      "org.apache.commons.io.file",
+      "org.apache.commons.io.build",
+      "org.apache.commons.io.IOCase",
+      "org.apache.commons.io.ThreadUtils",
+      "org.apache.commons.io.filefilter",
+      "org.apache.commons.io.comparator",
+      "org.apache.commons.io.FileUtils"
+    ],
+    "org.apache.commons.io.output": [
+      "org.apache.commons.io.IOIndexedException",
+      "org.apache.commons.io.input",
+      "org.apache.commons.io.file",
+      "org.apache.commons.io.IOExceptionList",
+      "org.apache.commons.io.TaggedIOException",
+      "org.apache.commons.io.Charsets",
+      "org.apache.commons.io.IOUtils",
+      "org.apache.commons.io.function",
+      "org.apache.commons.io.charset",
+      "org.apache.commons.io.build",
+      "org.apache.commons.io.FileUtils"
+    ],
+    "org.apache.commons.io.serialization": [
+      "org.apache.commons.io.build",
+      "org.apache.commons.io.FilenameUtils"
+    ],
+    "org.apache.commons.io.input.buffer": [
+      "org.apache.commons.io.IOUtils"
+    ]
+  },
+  "coupling_metrics": {
+    "org.apache.commons.io": {
+      "efferent": 6,
+      "afferent": 0,
+      "total": 6,
+      "instability": 1.0
+    },
+    "org.apache.commons.io.build": {
+      "efferent": 10,
+      "afferent": 6,
+      "total": 16,
+      "instability": 0.625
+    },
+    "org.apache.commons.io.channels": {
+      "efferent": 1,
+      "afferent": 2,
+      "total": 3,
+      "instability": 0.3333333333333333
+    },
+    "org.apache.commons.io.comparator": {
+      "efferent": 3,
+      "afferent": 1,
+      "total": 4,
+      "instability": 0.75
+    },
+    "org.apache.commons.io.file": {
+      "efferent": 10,
+      "afferent": 6,
+      "total": 16,
+      "instability": 0.625
+    },
+    "org.apache.commons.io.filefilter": {
+      "efferent": 9,
+      "afferent": 3,
+      "total": 12,
+      "instability": 0.75
+    },
+    "org.apache.commons.io.function": {
+      "efferent": 2,
+      "afferent": 6,
+      "total": 8,
+      "instability": 0.25
+    },
+    "org.apache.commons.io.input": {
+      "efferent": 13,
+      "afferent": 3,
+      "total": 16,
+      "instability": 0.8125
+    },
+    "org.apache.commons.io.monitor": {
+      "efferent": 7,
+      "afferent": 0,
+      "total": 7,
+      "instability": 1.0
+    },
+    "org.apache.commons.io.output": {
+      "efferent": 11,
+      "afferent": 3,
+      "total": 14,
+      "instability": 0.7857142857142857
+    },
+    "org.apache.commons.io.serialization": {
+      "efferent": 2,
+      "afferent": 0,
+      "total": 2,
+      "instability": 1.0
+    },
+    "org.apache.commons.io.input.buffer": {
+      "efferent": 1,
+      "afferent": 0,
+      "total": 1,
+      "instability": 1.0
+    }
+  },
+  "circular_dependencies": [
+    {
+      "package1": "org.apache.commons.io.build",
+      "package2": "org.apache.commons.io.input"
+    },
+    {
+      "package1": "org.apache.commons.io.build",
+      "package2": "org.apache.commons.io.file"
+    },
+    {
+      "package1": "org.apache.commons.io.build",
+      "package2": "org.apache.commons.io.output"
+    },
+    {
+      "package1": "org.apache.commons.io.file",
+      "package2": "org.apache.commons.io.filefilter"
+    },
+    {
+      "package1": "org.apache.commons.io.input",
+      "package2": "org.apache.commons.io.output"
+    }
+  ]
+}

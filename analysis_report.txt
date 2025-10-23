@@ -1,0 +1,200 @@
+================================================================================
+APACHE COMMONS IO - CODE ANALYSIS REPORT
+================================================================================
+
+1. PROJECT OVERVIEW
+--------------------------------------------------------------------------------
+Total Java Files: 268
+Total Lines of Code: 60202
+  - Code Lines: 20153
+  - Comment Lines: 34889
+  - Blank Lines: 5160
+Total Classes: 514
+Total Methods: 3050
+Total Packages: 15
+
+2. LARGEST FILES (by lines of code)
+--------------------------------------------------------------------------------
+1. org\apache\commons\io\IOUtils.java
+   Lines: 4105 (Code: 1125, Comments: 2781)
+   Classes: 11, Methods: 186
+
+2. org\apache\commons\io\FileUtils.java
+   Lines: 3606 (Code: 1025, Comments: 2396)
+   Classes: 2, Methods: 160
+
+3. org\apache\commons\io\file\PathUtils.java
+   Lines: 2016 (Code: 781, Comments: 1114)
+   Classes: 2, Methods: 115
+
+4. org\apache\commons\io\FilenameUtils.java
+   Lines: 1729 (Code: 621, Comments: 1006)
+   Classes: 8, Methods: 55
+
+5. org\apache\commons\io\build\AbstractOrigin.java
+   Lines: 1268 (Code: 457, Comments: 697)
+   Classes: 15, Methods: 90
+
+6. org\apache\commons\io\input\Tailer.java
+   Lines: 1093 (Code: 433, Comments: 572)
+   Classes: 5, Methods: 57
+
+7. org\apache\commons\io\input\XmlStreamReader.java
+   Lines: 962 (Code: 392, Comments: 496)
+   Classes: 4, Methods: 34
+
+8. org\apache\commons\io\file\FilesUncheck.java
+   Lines: 810 (Code: 203, Comments: 545)
+   Classes: 1, Methods: 57
+
+9. org\apache\commons\io\FileSystem.java
+   Lines: 737 (Code: 290, Comments: 393)
+   Classes: 0, Methods: 33
+
+10. org\apache\commons\io\filefilter\FileFilterUtils.java
+   Lines: 732 (Code: 177, Comments: 505)
+   Classes: 2, Methods: 43
+
+3. COMPLEXITY ANALYSIS
+--------------------------------------------------------------------------------
+Average Method Complexity: 1.55
+Maximum Method Complexity: 30
+Methods with Complexity > 10: 19
+Methods with Complexity > 15: 9
+
+Top 10 Most Complex Methods:
+1. doNormalize (Complexity: 30)
+   File: commons-io\src\main\java\org\apache\commons\io\FilenameUtils.java
+   Lines: 97
+
+2. calculateRawEncoding (Complexity: 26)
+   File: commons-io\src\main\java\org\apache\commons\io\input\XmlStreamReader.java
+   Lines: 56
+
+3. isIPv6Address (Complexity: 25)
+   File: commons-io\src\main\java\org\apache\commons\io\FilenameUtils.java
+   Lines: 59
+
+4. readLine (Complexity: 25)
+   File: commons-io\src\main\java\org\apache\commons\io\input\UnsynchronizedBufferedReader.java
+   Lines: 70
+
+5. getPrefixLength (Complexity: 23)
+   File: commons-io\src\main\java\org\apache\commons\io\FilenameUtils.java
+   Lines: 60
+
+6. run (Complexity: 20)
+   File: commons-io\src\main\java\org\apache\commons\io\input\Tailer.java
+   Lines: 96
+
+7. calculateHttpEncoding (Complexity: 19)
+   File: commons-io\src\main\java\org\apache\commons\io\input\XmlStreamReader.java
+   Lines: 65
+
+8. wildcardMatch (Complexity: 18)
+   File: commons-io\src\main\java\org\apache\commons\io\FilenameUtils.java
+   Lines: 77
+
+9. read (Complexity: 16)
+   File: commons-io\src\main\java\org\apache\commons\io\input\UnsynchronizedBufferedInputStream.java
+   Lines: 67
+
+10. contentEquals (Complexity: 15)
+   File: commons-io\src\main\java\org\apache\commons\io\IOUtils.java
+   Lines: 48
+
+4. PACKAGE STRUCTURE
+--------------------------------------------------------------------------------
+Package: org.apache.commons.io
+  Files: 34
+  Classes: 88, Methods: 714
+
+Package: org.apache.commons.io.build
+  Files: 5
+  Classes: 29, Methods: 159
+
+Package: org.apache.commons.io.channels
+  Files: 5
+  Classes: 6, Methods: 33
+
+Package: org.apache.commons.io.charset
+  Files: 3
+  Classes: 2, Methods: 5
+
+Package: org.apache.commons.io.comparator
+  Files: 11
+  Classes: 10, Methods: 32
+
+Package: org.apache.commons.io.file
+  Files: 16
+  Classes: 23, Methods: 311
+
+Package: org.apache.commons.io.file.attribute
+  Files: 2
+  Classes: 1, Methods: 24
+
+Package: org.apache.commons.io.file.spi
+  Files: 2
+  Classes: 1, Methods: 6
+
+Package: org.apache.commons.io.filefilter
+  Files: 32
+  Classes: 40, Methods: 258
+
+Package: org.apache.commons.io.function
+  Files: 35
+  Classes: 12, Methods: 192
+
+Package: org.apache.commons.io.input
+  Files: 64
+  Classes: 158, Methods: 772
+
+Package: org.apache.commons.io.input.buffer
+  Files: 4
+  Classes: 3, Methods: 24
+
+Package: org.apache.commons.io.monitor
+  Files: 7
+  Classes: 7, Methods: 89
+
+Package: org.apache.commons.io.output
+  Files: 41
+  Classes: 94, Methods: 390
+
+Package: org.apache.commons.io.serialization
+  Files: 7
+  Classes: 40, Methods: 41
+
+5. COMMENT ANALYSIS
+--------------------------------------------------------------------------------
+Overall Comment Ratio: 57.95%
+
+Top 10 Least Commented Files:
+1. org\apache\commons\io\CloseableURLConnection.java
+   Comment Ratio: 6.88%
+   Code Lines: 204, Comment Lines: 19
+
+2. org\apache\commons\io\channels\CloseShieldChannelHandler.java
+   Comment Ratio: 25.31%
+   Code Lines: 108, Comment Lines: 41
+
+3. org\apache\commons\io\monitor\SerializableFileTime.java
+   Comment Ratio: 28.97%
+   Code Lines: 58, Comment Lines: 31
+
+4. org\apache\commons\io\channels\ByteArraySeekableByteChannel.java
+   Comment Ratio: 29.18%
+   Code Lines: 174, Comment Lines: 82
+
+7. org\apache\commons\io\input\ReadAheadInputStream.java
+   Comment Ratio: 32.16%
+   Code Lines: 334, Comment Lines: 182
+
+9. org\apache\commons\io\input\ByteBufferCleaner.java
+   Comment Ratio: 34.19%
+   Code Lines: 61, Comment Lines: 40
+
+10. org\apache\commons\io\input\WindowsLineEndingInputStream.java
+   Comment Ratio: 34.40%
+   Code Lines: 67, Comment Lines: 43
+

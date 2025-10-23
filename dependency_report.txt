@@ -1,0 +1,225 @@
+================================================================================
+DEPENDENCY ANALYSIS REPORT
+================================================================================
+
+1. PACKAGE DEPENDENCIES
+--------------------------------------------------------------------------------
+
+Package: org.apache.commons.io
+Dependencies (6):
+  -> org.apache.commons.io.channels
+  -> org.apache.commons.io.file
+  -> org.apache.commons.io.filefilter
+  -> org.apache.commons.io.function
+  -> org.apache.commons.io.input
+  -> org.apache.commons.io.output
+
+Package: org.apache.commons.io.build
+Dependencies (10):
+  -> org.apache.commons.io.Charsets
+  -> org.apache.commons.io.IORandomAccessFile
+  -> org.apache.commons.io.IOUtils
+  -> org.apache.commons.io.RandomAccessFileMode
+  -> org.apache.commons.io.RandomAccessFiles
+  -> org.apache.commons.io.channels
+  -> org.apache.commons.io.file
+  -> org.apache.commons.io.function
+  -> org.apache.commons.io.input
+  -> org.apache.commons.io.output
+
+Package: org.apache.commons.io.channels
+Dependencies (1):
+  -> org.apache.commons.io.IOUtils
+
+Package: org.apache.commons.io.comparator
+Dependencies (3):
+  -> org.apache.commons.io.FileUtils
+  -> org.apache.commons.io.FilenameUtils
+  -> org.apache.commons.io.IOCase
+
+Package: org.apache.commons.io.file
+Dependencies (10):
+  -> org.apache.commons.io.Charsets
+  -> org.apache.commons.io.FileUtils
+  -> org.apache.commons.io.FilenameUtils
+  -> org.apache.commons.io.IOUtils
+  -> org.apache.commons.io.RandomAccessFileMode
+  -> org.apache.commons.io.RandomAccessFiles
+  -> org.apache.commons.io.ThreadUtils
+  -> org.apache.commons.io.build
+  -> org.apache.commons.io.filefilter
+  -> org.apache.commons.io.function
+
+Package: org.apache.commons.io.filefilter
+Dependencies (9):
+  -> org.apache.commons.io.FileUtils
+  -> org.apache.commons.io.FilenameUtils
+  -> org.apache.commons.io.IOCase
+  -> org.apache.commons.io.IOUtils
+  -> org.apache.commons.io.RandomAccessFileMode
+  -> org.apache.commons.io.RandomAccessFiles
+  -> org.apache.commons.io.build
+  -> org.apache.commons.io.file
+  -> org.apache.commons.io.function
+
+Package: org.apache.commons.io.function
+Dependencies (2):
+  -> org.apache.commons.io.IOExceptionList
+  -> org.apache.commons.io.IOIndexedException
+
+Package: org.apache.commons.io.input
+Dependencies (13):
+  -> org.apache.commons.io.ByteOrderMark
+  -> org.apache.commons.io.Charsets
+  -> org.apache.commons.io.EndianUtils
+  -> org.apache.commons.io.FileSystem
+  -> org.apache.commons.io.IOUtils
+  -> org.apache.commons.io.StandardLineSeparator
+  -> org.apache.commons.io.TaggedIOException
+  -> org.apache.commons.io.ThreadUtils
+  -> org.apache.commons.io.build
+  -> org.apache.commons.io.charset
+  -> org.apache.commons.io.file
+  -> org.apache.commons.io.function
+  -> org.apache.commons.io.output
+
+Package: org.apache.commons.io.input.buffer
+Dependencies (1):
+  -> org.apache.commons.io.IOUtils
+
+Package: org.apache.commons.io.monitor
+Dependencies (7):
+  -> org.apache.commons.io.FileUtils
+  -> org.apache.commons.io.IOCase
+  -> org.apache.commons.io.ThreadUtils
+  -> org.apache.commons.io.build
+  -> org.apache.commons.io.comparator
+  -> org.apache.commons.io.file
+  -> org.apache.commons.io.filefilter
+
+Package: org.apache.commons.io.output
+Dependencies (11):
+  -> org.apache.commons.io.Charsets
+  -> org.apache.commons.io.FileUtils
+  -> org.apache.commons.io.IOExceptionList
+  -> org.apache.commons.io.IOIndexedException
+  -> org.apache.commons.io.IOUtils
+  -> org.apache.commons.io.TaggedIOException
+  -> org.apache.commons.io.build
+  -> org.apache.commons.io.charset
+  -> org.apache.commons.io.file
+  -> org.apache.commons.io.function
+  -> org.apache.commons.io.input
+
+Package: org.apache.commons.io.serialization
+Dependencies (2):
+  -> org.apache.commons.io.FilenameUtils
+  -> org.apache.commons.io.build
+
+
+2. COUPLING METRICS
+--------------------------------------------------------------------------------
+
+Package                                            Efferent   Afferent   Total      Instability
+------------------------------------------------------------------------------------------
+org.apache.commons.io.build                        10         6          16         0.62      
+org.apache.commons.io.file                         10         6          16         0.62      
+org.apache.commons.io.input                        13         3          16         0.81      
+org.apache.commons.io.output                       11         3          14         0.79      
+org.apache.commons.io.filefilter                   9          3          12         0.75      
+org.apache.commons.io.function                     2          6          8          0.25      
+org.apache.commons.io.monitor                      7          0          7          1.00      
+org.apache.commons.io                              6          0          6          1.00      
+org.apache.commons.io.comparator                   3          1          4          0.75      
+org.apache.commons.io.channels                     1          2          3          0.33      
+org.apache.commons.io.serialization                2          0          2          1.00      
+org.apache.commons.io.input.buffer                 1          0          1          1.00      
+
+
+3. TOP 10 MOST COUPLED PACKAGES
+--------------------------------------------------------------------------------
+1. org.apache.commons.io.build
+   Total Coupling: 16
+   Efferent (Outgoing): 10
+   Afferent (Incoming): 6
+   Instability: 0.62
+
+2. org.apache.commons.io.file
+   Total Coupling: 16
+   Efferent (Outgoing): 10
+   Afferent (Incoming): 6
+   Instability: 0.62
+
+3. org.apache.commons.io.input
+   Total Coupling: 16
+   Efferent (Outgoing): 13
+   Afferent (Incoming): 3
+   Instability: 0.81
+
+4. org.apache.commons.io.output
+   Total Coupling: 14
+   Efferent (Outgoing): 11
+   Afferent (Incoming): 3
+   Instability: 0.79
+
+5. org.apache.commons.io.filefilter
+   Total Coupling: 12
+   Efferent (Outgoing): 9
+   Afferent (Incoming): 3
+   Instability: 0.75
+
+6. org.apache.commons.io.function
+   Total Coupling: 8
+   Efferent (Outgoing): 2
+   Afferent (Incoming): 6
+   Instability: 0.25
+
+7. org.apache.commons.io.monitor
+   Total Coupling: 7
+   Efferent (Outgoing): 7
+   Afferent (Incoming): 0
+   Instability: 1.00
+
+8. org.apache.commons.io
+   Total Coupling: 6
+   Efferent (Outgoing): 6
+   Afferent (Incoming): 0
+   Instability: 1.00
+
+9. org.apache.commons.io.comparator
+   Total Coupling: 4
+   Efferent (Outgoing): 3
+   Afferent (Incoming): 1
+   Instability: 0.75
+
+10. org.apache.commons.io.channels
+   Total Coupling: 3
+   Efferent (Outgoing): 1
+   Afferent (Incoming): 2
+   Instability: 0.33
+
+
+4. CIRCULAR DEPENDENCIES
+--------------------------------------------------------------------------------
+Found 5 circular dependencies:
+
+1. org.apache.commons.io.build <-> org.apache.commons.io.input
+   Resolution Suggestion: Consider extracting common functionality
+   into a separate package or use dependency inversion.
+
+2. org.apache.commons.io.build <-> org.apache.commons.io.file
+   Resolution Suggestion: Consider extracting common functionality
+   into a separate package or use dependency inversion.
+
+3. org.apache.commons.io.build <-> org.apache.commons.io.output
+   Resolution Suggestion: Consider extracting common functionality
+   into a separate package or use dependency inversion.
+
+4. org.apache.commons.io.file <-> org.apache.commons.io.filefilter
+   Resolution Suggestion: Consider extracting common functionality
+   into a separate package or use dependency inversion.
+
+5. org.apache.commons.io.input <-> org.apache.commons.io.output
+   Resolution Suggestion: Consider extracting common functionality
+   into a separate package or use dependency inversion.
+

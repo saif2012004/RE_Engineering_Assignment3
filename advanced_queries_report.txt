@@ -1,0 +1,181 @@
+================================================================================
+ADVANCED CODE QUERIES REPORT
+================================================================================
+
+QUERY 1: Public Methods with >5 Parameters Returning Boolean
+--------------------------------------------------------------------------------
+No methods found matching this criteria.
+
+
+Why this matters: Methods with many parameters are harder to maintain
+and understand. Consider using parameter objects or builder pattern.
+
+
+================================================================================
+QUERY 2: Empty or Comment-Only Catch Blocks
+--------------------------------------------------------------------------------
+Found 11 empty catch blocks:
+
+File: java\org\apache\commons\io\FileUtils.java:1214
+Catch body: // malformed percent-encoded octet, fall through and
+                        // append characters li
+
+File: java\org\apache\commons\io\FileUtils.java:1308
+Catch body: // ignore
+
+File: java\org\apache\commons\io\ThreadMonitor.java:105
+Catch body: // timeout not reached
+
+File: java\org\apache\commons\io\file\DeletingPathVisitor.java:165
+Catch body: // ignore
+
+File: java\org\apache\commons\io\file\PathUtils.java:655
+Catch body: // Ignore and try again below.
+
+File: java\org\apache\commons\io\file\PathUtils.java:1710
+Catch body: // Retry with POSIX below.
+
+File: java\org\apache\commons\io\filefilter\MagicNumberFileFilter.java:256
+Catch body: // Do nothing, fall through and do not accept file
+
+File: java\org\apache\commons\io\filefilter\MagicNumberFileFilter.java:292
+Catch body: // Do nothing, fall through and do not accept file
+
+File: java\org\apache\commons\io\input\ReadAheadInputStream.java:322
+Catch body: // TODO Rethrow as UncheckedIOException?
+
+File: java\org\apache\commons\io\monitor\FileAlterationMonitor.java:151
+Catch body: // ignore
+
+File: java\org\apache\commons\io\output\ThresholdingOutputStream.java:127
+Catch body: // ignore
+
+
+Why this is bad practice:
+- Silently swallows exceptions, hiding errors
+- Makes debugging difficult
+- Violates fail-fast principle
+- At minimum, should log the exception
+
+
+================================================================================
+QUERY 3: Top 10 Least Commented Files
+--------------------------------------------------------------------------------
+File                                                         Code       Comments   Ratio     
+------------------------------------------------------------------------------------------
+java\org\apache\commons\io\CloseableURLConnection.java       204        19         0.09      
+java\org\apache\commons\io\channels\CloseShieldChannelHandler.java 108        41         0.38      
+java\org\apache\commons\io\channels\ByteArraySeekableByteChannel.java 174        82         0.47      
+java\org\apache\commons\io\monitor\SerializableFileTime.java 58         31         0.53      
+java\org\apache\commons\io\function\UncheckedIOBaseStream.java 48         26         0.54      
+java\org\apache\commons\io\input\ReadAheadInputStream.java   334        182        0.54      
+java\org\apache\commons\io\function\UncheckedIOSpliterator.java 45         25         0.56      
+java\org\apache\commons\io\filefilter\PathVisitorFileFilter.java 42         26         0.62      
+java\org\apache\commons\io\input\buffer\CircularBufferInputStream.java 78         49         0.63      
+java\org\apache\commons\io\input\WindowsLineEndingInputStream.java 67         43         0.64      
+
+
+Top 10 Most Commented Files:
+--------------------------------------------------------------------------------
+File                                                         Code       Comments   Ratio     
+------------------------------------------------------------------------------------------
+java\org\apache\commons\io\file\attribute\package-info.java  1          19         19.00     
+java\org\apache\commons\io\output\package-info.java          1          20         20.00     
+java\org\apache\commons\io\channels\package-info.java        1          21         21.00     
+java\org\apache\commons\io\charset\package-info.java         1          21         21.00     
+java\org\apache\commons\io\input\buffer\package-info.java    1          21         21.00     
+java\org\apache\commons\io\file\spi\package-info.java        1          21         21.00     
+java\org\apache\commons\io\package-info.java                 1          36         36.00     
+java\org\apache\commons\io\build\package-info.java           1          51         51.00     
+java\org\apache\commons\io\filefilter\package-info.java      1          172        172.00    
+java\org\apache\commons\io\comparator\package-info.java      1          177        177.00    
+
+
+================================================================================
+QUERY 4: Potentially Unused Methods (Sample)
+--------------------------------------------------------------------------------
+Note: This is a simplified analysis and may have false positives.
+Methods used via reflection or inheritance may be flagged.
+
+Found 633 potentially unused methods (showing first 20):
+
+Method: ByteBuffers
+File: java\org\apache\commons\io\ByteBuffers.java:71
+Call count: 0
+
+Method: ByteOrderParser
+File: java\org\apache\commons\io\ByteOrderParser.java:63
+Call count: 0
+
+Method: isAlias
+File: java\org\apache\commons\io\Charsets.java:167
+Call count: 1
+
+Method: isUTF8
+File: java\org\apache\commons\io\Charsets.java:178
+Call count: 0
+
+Method: isUTF8Alias
+File: java\org\apache\commons\io\Charsets.java:188
+Call count: 1
+
+Method: toCharsetDefault
+File: java\org\apache\commons\io\Charsets.java:269
+Call count: 0
+
+Method: Charsets
+File: java\org\apache\commons\io\Charsets.java:283
+Call count: 0
+
+Method: addRequestProperty
+File: java\org\apache\commons\io\CloseableURLConnection.java:51
+Call count: 1
+
+Method: connect
+File: java\org\apache\commons\io\CloseableURLConnection.java:61
+Call count: 1
+
+Method: getAllowUserInteraction
+File: java\org\apache\commons\io\CloseableURLConnection.java:71
+Call count: 1
+
+Method: getConnectTimeout
+File: java\org\apache\commons\io\CloseableURLConnection.java:76
+Call count: 1
+
+Method: getContentEncoding
+File: java\org\apache\commons\io\CloseableURLConnection.java:91
+Call count: 1
+
+Method: getContentLength
+File: java\org\apache\commons\io\CloseableURLConnection.java:96
+Call count: 1
+
+Method: getContentLengthLong
+File: java\org\apache\commons\io\CloseableURLConnection.java:101
+Call count: 1
+
+Method: getDate
+File: java\org\apache\commons\io\CloseableURLConnection.java:111
+Call count: 1
+
+Method: getDefaultUseCaches
+File: java\org\apache\commons\io\CloseableURLConnection.java:116
+Call count: 1
+
+Method: getDoInput
+File: java\org\apache\commons\io\CloseableURLConnection.java:121
+Call count: 1
+
+Method: getDoOutput
+File: java\org\apache\commons\io\CloseableURLConnection.java:126
+Call count: 1
+
+Method: getExpiration
+File: java\org\apache\commons\io\CloseableURLConnection.java:131
+Call count: 1
+
+Method: getHeaderFieldDate
+File: java\org\apache\commons\io\CloseableURLConnection.java:146
+Call count: 1
+
